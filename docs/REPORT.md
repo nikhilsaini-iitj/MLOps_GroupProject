@@ -321,4 +321,4 @@ MLOps_GroupProject/
 
 ---
 
-*Submitted by Group 2 (Nikhil Saini, Aryaveer Rathi, Y Sharathchandrika, Sarthak Kapoor), IIT Jodhpur*
+*Submitted by Group 2 (Nikhil Saini,  Aryaveer Rathi, Y Sharathchandrika, Sarthak Kapoor), IIT Jodhpur*
